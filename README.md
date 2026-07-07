@@ -35,6 +35,16 @@ The dataset used in this project is the NSL-KDD dataset, which includes labeled 
 
 ---
 
-## Prerequistes
+## Prerequisites
 
-- Make sure pandas, numpy and seaborn are installed.
+Install the pinned dependencies before running the notebook:
+
+```bash
+pip install -r requirements.txt
+```
+
+## Security
+
+- **Dataset integrity**: The notebook verifies the SHA-256 hash of the downloaded NSL-KDD dataset before processing. If the upstream file has been tampered with, execution stops with an error.
+- **`.gitignore`**: Configured to prevent accidental commits of credentials, secrets, and large data files.
+- **Pinned dependencies**: `requirements.txt` constrains library versions to reduce supply-chain risk.
