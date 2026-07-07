@@ -1,0 +1,21 @@
+[project]
+name = "cyb333-cybersecurity-dataset-analysis"
+version = "0.1.0"
+description = "Cybersecurity dataset analysis using the NSL-KDD dataset"
+requires-python = ">=3.9"
+dependencies = [
+    "pandas",
+    "numpy",
+    "matplotlib",
+    "seaborn",
+]
+
+[project.optional-dependencies]
+test = [
+    "pytest>=7",
+    "pytest-cov>=4",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--cov=src --cov-report=term-missing"
